@@ -38,7 +38,10 @@ class _QuizScreenState extends State<QuizScreen> {
           padding: EdgeInsets.all(16),
           child: Column(
             children: [
-              Text('Какой язык используется для разработки Flutter?', style: TextStyle(fontSize: 20)),
+              Text(
+                  'Какой язык используется для разработки Flutter?',
+                  style: TextStyle(fontSize: 20)
+              ),
               RadioListTile<int>(
                 title: Text('Английский'),
                 value: 0,
